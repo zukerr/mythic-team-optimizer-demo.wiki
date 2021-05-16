@@ -86,7 +86,7 @@ Po uruchomieniu usługi można sprawdzić jej działanie korzystając np. z prog
 
 Ścieżka do algorytmu: /api/Teams
 
-<img src="file:///data/images/postman_post_request_test.png" width="640"/>
+<img src="https://github.com/zukerr/mythic-team-optimizer-demo/blob/main/data/images/postman_post_request_test.png" width="640"/>
 
 Algorytm zwraca obiekt z elementami:
 
@@ -113,19 +113,19 @@ Po otrzymaniu wyniku z interfejsu, analizuje go i wyświetla w sposób graficzny
 Przykładowe użycie aplikacji klienckiej:
 
 Na pierwszym ekranie możemy podać adres interfejsu REST:\
-<img src="file:///data/images/client_url.png" width="640"/>
+<img src="https://github.com/zukerr/mythic-team-optimizer-demo/blob/main/data/images/client_url.png" width="640"/>
 
 Po potwierdzeniu adresu możemy wybrać dungeon(loch) wybierając przycisk.\
-<img src="file:///data/images/client_dungeons.png" width="640"/>
+<img src="https://github.com/zukerr/mythic-team-optimizer-demo/blob/main/data/images/client_dungeons.png" width="640"/>
 
 Następnie stajemy przed wyborem specjalizacji - aplikacja sama wydedukuje klasę postaci.\
-<img src="file:///data/images/client_specs.png" width="640"/>
+<img src="https://github.com/zukerr/mythic-team-optimizer-demo/blob/main/data/images/client_specs.png" width="640"/>
 
 Po wybraniu specjalizacji musimy chwilę odczekać na wynik, zatem wyświetlony jest ekran ładowania.\
-<img src="file:///data/images/client_loading.png" width="640"/>
+<img src="https://github.com/zukerr/mythic-team-optimizer-demo/blob/main/data/images/client_loading.png" width="640"/>
 
 Jeśli operacja przebiegła pomyślnie wyświetlane są wyniki.\
-<img src="file:///data/images/client_results.png" width="640"/>
+<img src="https://github.com/zukerr/mythic-team-optimizer-demo/blob/main/data/images/client_results.png" width="640"/>
 
 ## 5. Uruchomienie kontenera z usługą
 Korzystając z Docker CLI obraz może zostać uruchomiony przez użycie polecenia:
